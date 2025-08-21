@@ -62,7 +62,7 @@ Link: https://github.com/pygsl/pygsl
   the default settings lead to optimization of lambda_1 at B=20.0 and with MPS for eigenvalue computation (no symmetry assumed).
 - runtime depends on machine, but should be a few minutes per iteration and total runtime until convergence should be 1-2 hours
 
-### script_plot.py ### 
+### script_plot_mayavi.py ### 
 
 - an example script for plotting domains
 - when plotting "rot_" files with coefficients of axisymmetric domains, one should set 
